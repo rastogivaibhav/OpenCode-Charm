@@ -12,7 +12,7 @@ A lock-screen companion for OpenCode on the OnePlus 7 (Termux).
 chat interface, quick actions, and hold-to-talk control are all visible in one
 screen.*
 
-[Additional screenshot](docs/screenshot.jpg) · [Full engineering article](docs/OpenCode-Charm-article.md)
+[Additional screenshot](docs/screenshot.jpg) · [Full engineering article](docs/ARTICLE.md)
 
 
 ```
@@ -30,8 +30,7 @@ charmd (Termux, Node, detached supervised process)
 ```
 
 The full engineering write-up — architecture, security model, build quirks, testing,
-and a detailed replication guide — is in [`docs/OpenCode-Charm-article.md`](docs/OpenCode-Charm-article.md).
-The same article is also available as [`docs/ARTICLE.md`](docs/ARTICLE.md), with a
+and a detailed replication guide — is in [`docs/ARTICLE.md`](docs/ARTICLE.md), with a
 self-contained HTML version at [`docs/ARTICLE.html`](docs/ARTICLE.html).
 
 ## What's in this package
@@ -50,8 +49,7 @@ self-contained HTML version at [`docs/ARTICLE.html`](docs/ARTICLE.html).
 | `tools/mock-opencode.mjs` | Quota-free mock OpenCode CLI for routing/UI tests |
 | `agent/charm-locked.md` | Restricted OpenCode agent for lock-screen mode |
 | `mcp/android/` | `android-mcp` stdio server (40 tools), env snapshot script, test client |
-| `docs/OpenCode-Charm-article.md` | Uploaded engineering article and replication guide |
-| `docs/ARTICLE.md` / `.html` | Mirrored Markdown and self-contained HTML article |
+| `docs/ARTICLE.md` / `.html` | Engineering article and self-contained HTML version |
 | `docs/OpenCode-Charm-Screenshot.jpg` | Featured screenshot of the running app |
 
 Not included (created or fetched locally):

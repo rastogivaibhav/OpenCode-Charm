@@ -6,7 +6,13 @@ A lock-screen companion for OpenCode on the OnePlus 7 (Termux).
 >
 > **Security and installation:** Build your own APK locally so that your bridge token and signing key are unique. The locked agent is a capability-reduction experiment, not a hardened security boundary: the daemon currently trusts the authenticated client's reported lock state. Some Android MCP tools are unavailable on the Google Play version of Termux. Live locked-mode model/tool execution was not independently verified; locked routing was exercised with the mock backend. Do not expose the daemon to a network or rely on it to protect sensitive data.
 
-[Original screenshot of Charm running on the phone](docs/screenshot.jpg) · [Full engineering article](docs/ARTICLE.md)
+![OpenCode Charm running on a OnePlus 7](docs/OpenCode-Charm-Screenshot.jpg)
+
+*OpenCode Charm in unlocked mode: the animated mascot, Termux connection status,
+chat interface, quick actions, and hold-to-talk control are all visible in one
+screen.*
+
+[Additional screenshot](docs/screenshot.jpg) · [Full engineering article](docs/OpenCode-Charm-article.md)
 
 
 ```
@@ -24,8 +30,9 @@ charmd (Termux, Node, detached supervised process)
 ```
 
 The full engineering write-up — architecture, security model, build quirks, testing,
-and a detailed replication guide — is in [`docs/ARTICLE.md`](docs/ARTICLE.md)
-(and the self-contained [`docs/ARTICLE.html`](docs/ARTICLE.html)).
+and a detailed replication guide — is in [`docs/OpenCode-Charm-article.md`](docs/OpenCode-Charm-article.md).
+The same article is also available as [`docs/ARTICLE.md`](docs/ARTICLE.md), with a
+self-contained HTML version at [`docs/ARTICLE.html`](docs/ARTICLE.html).
 
 ## What's in this package
 
@@ -43,7 +50,9 @@ and a detailed replication guide — is in [`docs/ARTICLE.md`](docs/ARTICLE.md)
 | `tools/mock-opencode.mjs` | Quota-free mock OpenCode CLI for routing/UI tests |
 | `agent/charm-locked.md` | Restricted OpenCode agent for lock-screen mode |
 | `mcp/android/` | `android-mcp` stdio server (40 tools), env snapshot script, test client |
-| `docs/ARTICLE.md` / `.html` | Detailed engineering article and replication guide |
+| `docs/OpenCode-Charm-article.md` | Uploaded engineering article and replication guide |
+| `docs/ARTICLE.md` / `.html` | Mirrored Markdown and self-contained HTML article |
+| `docs/OpenCode-Charm-Screenshot.jpg` | Featured screenshot of the running app |
 
 Not included (created or fetched locally):
 

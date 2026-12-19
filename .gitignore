@@ -1,0 +1,9 @@
+# local build artifacts and secrets — never commit these
+build/
+tools/android.jar
+*.apk
+*.apk.idsig
+charm.keystore
+token
+termux-env.json
+node_modules/

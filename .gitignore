@@ -7,3 +7,4 @@ charm.keystore
 token
 termux-env.json
 node_modules/
+desktop.ini
